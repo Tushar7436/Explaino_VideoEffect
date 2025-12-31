@@ -1,0 +1,45 @@
+# # Explano Video Export Service
+# explano-video-export
+
+# # Binaries
+# *.exe
+# *.exe~
+# *.dll
+# *.so
+# *.dylib
+
+# # Test binary
+# *.test
+
+# # Output of the go coverage tool
+# *.out
+
+# # Dependency directories
+# vendor/
+
+# # Go workspace file
+# go.work
+
+# # IDE
+# .vscode/
+# .idea/
+# *.swp
+# *.swo
+# *~
+
+# # OS
+# .DS_Store
+# Thumbs.db
+
+# # Video files (for testing)
+# *.mp4
+# *.avi
+# *.mov
+# *.mkv
+# *.webm
+
+# # Generated output videos
+# outputs/
+
+# # Logs
+# *.log
